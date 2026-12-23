@@ -1,5 +1,19 @@
 # Change Log
 
+## [7.1.1](https://github.com/IkramulMurad-BCL/EFQRCode/releases/tag/7.1.1) (2026-12-23)
+
+#### Add
+
+- Tinted support for eyes and dots
+
+#### Fix
+
+- Logo render lag
+- Logo static size
+- Aspect of images in logo, foreground and background
+
+---
+
 ## [7.0.3](https://github.com/EFPrefix/EFQRCode/releases/tag/7.0.3) (2025-08-03)
 
 #### Fix

@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'EFQRCode'
-    s.version          = '7.0.3'
+    s.version          = '7.1.1'
     s.summary          = 'A better way to operate quick response code in Swift.'
 
     s.description      = <<-DESC
